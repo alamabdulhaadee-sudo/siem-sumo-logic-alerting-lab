@@ -1,0 +1,6 @@
+_sourceCategory=lab/auth
+"sudo"
+"authentication failure"
+| parse "user=* ;" as user
+| count by user
+| sort by _count desc

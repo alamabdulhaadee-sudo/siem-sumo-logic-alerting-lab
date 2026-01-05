@@ -1,0 +1,6 @@
+_sourceCategory=lab/auth
+("Failed password" OR "authentication failure")
+"root"
+| parse "from * port *" as src_ip, port
+| count by src_ip
+| sort by _count desc

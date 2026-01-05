@@ -1,0 +1,6 @@
+_sourceCategory=lab/auth
+"Failed password"
+| parse "from * port *" as src_ip, port
+| timeslice 5m
+| count by src_ip, _timeslice
+| where _count >= 3

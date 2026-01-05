@@ -1,0 +1,54 @@
+Dec 30 21:10:01 labhost sshd[1111]: Failed password for invalid user admin from 203.0.113.10 port 51422 ssh2
+Dec 30 21:10:05 labhost sshd[1112]: Failed password for invalid user admin from 203.0.113.10 port 51423 ssh2
+Dec 30 21:10:09 labhost sshd[1113]: Failed password for invalid user admin from 203.0.113.10 port 51424 ssh2
+Dec 30 21:10:12 labhost sshd[1114]: Failed password for invalid user admin from 203.0.113.10 port 51425 ssh2
+Dec 30 21:10:16 labhost sshd[1115]: Failed password for invalid user admin from 203.0.113.10 port 51426 ssh2
+Dec 30 21:10:20 labhost sshd[1116]: Failed password for invalid user admin from 203.0.113.10 port 51427 ssh2
+Dec 30 21:10:24 labhost sshd[1117]: Failed password for invalid user admin from 203.0.113.10 port 51428 ssh2
+Dec 30 21:10:28 labhost sshd[1118]: Failed password for invalid user admin from 203.0.113.10 port 51429 ssh2
+Dec 30 21:10:32 labhost sshd[1119]: Failed password for invalid user admin from 203.0.113.10 port 51430 ssh2
+Dec 30 21:10:36 labhost sshd[1120]: Failed password for invalid user admin from 203.0.113.10 port 51431 ssh2
+
+Dec 30 21:12:01 labhost sshd[1201]: Failed password for invalid user test from 198.51.100.77 port 60211 ssh2
+Dec 30 21:12:05 labhost sshd[1202]: Failed password for invalid user guest from 198.51.100.77 port 60212 ssh2
+Dec 30 21:12:09 labhost sshd[1203]: Failed password for invalid user ubuntu from 198.51.100.77 port 60213 ssh2
+Dec 30 21:12:13 labhost sshd[1204]: Failed password for invalid user deploy from 198.51.100.77 port 60214 ssh2
+Dec 30 21:12:17 labhost sshd[1205]: Failed password for invalid user postgres from 198.51.100.77 port 60215 ssh2
+Dec 30 21:12:21 labhost sshd[1206]: Failed password for invalid user oracle from 198.51.100.77 port 60216 ssh2
+
+Dec 30 21:15:40 labhost sshd[1301]: Failed password for root from 192.0.2.55 port 42319 ssh2
+Dec 30 21:15:45 labhost sshd[1302]: Failed password for root from 192.0.2.55 port 42320 ssh2
+
+Dec 30 21:20:10 labhost sudo: pam_unix(sudo:auth): authentication failure; logname= user=raafay tty=/dev/ttys001 ruser= rhost=  user=raafay
+Dec 30 21:20:11 labhost sudo: raafay : 3 incorrect password attempts ; TTY=ttys001 ; PWD=/Users/raafay ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Dec 30 21:20:30 labhost sudo: pam_unix(sudo:auth): authentication failure; logname= user=raafay tty=/dev/ttys001 ruser= rhost=  user=raafay
+Dec 30 21:20:31 labhost sudo: raafay : 3 incorrect password attempts ; TTY=ttys001 ; PWD=/Users/raafay ; USER=root ; COMMAND=/usr/bin/apt update
+Jan 03 13:36:47 labhost sshd[3001]: Failed password for invalid user admin from 203.0.113.10 port 53001 ssh2
+Jan 03 13:36:47 labhost sshd[3002]: Failed password for invalid user admin from 203.0.113.10 port 53002 ssh2
+Jan 03 13:36:47 labhost sshd[3003]: Failed password for invalid user admin from 203.0.113.10 port 53003 ssh2
+Jan 03 13:36:47 labhost sshd[3004]: Failed password for invalid user admin from 203.0.113.10 port 53004 ssh2
+Jan 03 13:36:47 labhost sshd[3005]: Failed password for invalid user admin from 203.0.113.10 port 53005 ssh2
+Jan 03 14:04:24 labhost sshd[8888]: Failed password for invalid user demo from 203.0.113.88 port 2222 ssh2
+Jan 03 14:12:40 labhost sshd[1234]: Failed password for invalid user finaltest from 198.51.100.99 port 2222 ssh2
+Jan 04 14:38:24 labhost sshd[5001]: Failed password for invalid user admin from 203.0.113.10 port 54001 ssh2
+Jan 04 14:38:24 labhost sshd[5002]: Failed password for invalid user admin from 203.0.113.10 port 54002 ssh2
+Jan 04 14:38:24 labhost sshd[5003]: Failed password for invalid user admin from 203.0.113.10 port 54003 ssh2
+Jan 04 14:38:24 labhost sshd[5004]: Failed password for invalid user admin from 203.0.113.10 port 54004 ssh2
+Jan 04 14:38:24 labhost sshd[5005]: Failed password for invalid user admin from 203.0.113.10 port 54005 ssh2
+Jan 04 14:38:24 labhost sshd[5006]: Failed password for invalid user admin from 203.0.113.10 port 54006 ssh2
+Jan 04 14:38:24 labhost sshd[5007]: Failed password for invalid user admin from 203.0.113.10 port 54007 ssh2
+Jan 04 14:38:24 labhost sshd[5008]: Failed password for invalid user admin from 203.0.113.10 port 54008 ssh2
+Jan 04 14:38:24 labhost sshd[5009]: Failed password for invalid user admin from 203.0.113.10 port 54009 ssh2
+Jan 04 14:38:24 labhost sshd[50010]: Failed password for invalid user admin from 203.0.113.10 port 540010 ssh2
+Jan 04 14:43:56 labhost sshd[3001]: Failed password for invalid user admin from 203.0.113.10 port 53001 ssh2
+Jan 04 14:43:56 labhost sshd[3002]: Failed password for invalid user admin from 203.0.113.10 port 53002 ssh2
+Jan 04 14:43:56 labhost sshd[3003]: Failed password for invalid user admin from 203.0.113.10 port 53003 ssh2
+Jan 04 14:43:56 labhost sshd[3004]: Failed password for invalid user admin from 203.0.113.10 port 53004 ssh2
+Jan 04 14:43:56 labhost sshd[3005]: Failed password for invalid user admin from 203.0.113.10 port 53005 ssh2
+Jan 04 15:00:01 labhost sshd[4001]: Failed password for invalid user testuser from 198.51.100.23 port 55555 ssh2
+Jan 04 15:00:01 labhost sshd[4001]: Failed password for invalid user testuser from 198.51.100.23 port 55555 ssh2
+Jan 04 15:00:01 labhost sshd[4001]: Failed password for invalid user testuser from 198.51.100.23 port 55555 ssh2
+Jan 04 15:00:01 labhost sshd[4001]: Failed password for invalid user testuser from 198.51.100.23 port 55555 ssh2
+Jan 04 15:00:01 labhost sshd[4001]: Failed password for invalid user testuser from 198.51.100.23 port 55555 ssh2
+Jan 04 15:00:01 labhost sshd[4001]: Failed password for invalid user testuser from 198.51.100.23 port 55555 ssh2
+Sun  4 Jan 2026 15:03:38 EST sshd[7777]: Failed password for invalid user labtest from 8.8.8.8 port 2222 ssh2

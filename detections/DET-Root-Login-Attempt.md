@@ -3,11 +3,18 @@
 ## Goal
 Detect failed authentication attempts targeting the `root` account.
 
+## Severity
+**Medium**
+
 ## Data required
 Linux SSH/auth logs.
 
 ## Query
-(Will be added in `sumo/queries/root_login_attempts.txt`)
+```sumo
+_sourceCategory=lab/auth
+"Failed password"
+"invalid user root"
+```
 
 ## Alert logic
 (Will be added in `sumo/monitors/`)

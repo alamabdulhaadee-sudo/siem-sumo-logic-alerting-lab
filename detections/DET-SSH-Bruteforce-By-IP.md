@@ -3,11 +3,21 @@
 ## Goal
 Detect repeated failed SSH authentication attempts from a single source IP within a short time window.
 
+## Severity
+**Medium**
+
 ## Data required
 Linux SSH/auth logs.
 
 ## Query
-(Will be added in `sumo/queries/ssh_bruteforce.txt`)
+```sumo
+_sourceCategory=lab/auth
+"Failed password"
+| parse "from * port *" as src_ip, port
+| timeslice 5m
+| count by src_ip, _timeslice
+| where _count >= 3
+```
 
 ## Alert logic
 (Will be added in `sumo/monitors/`)

@@ -3,11 +3,18 @@
 ## Goal
 Detect repeated sudo authentication failures, which may indicate privilege escalation attempts or user error.
 
+## Severity
+**Medium**
+
 ## Data required
 Linux auth logs (sudo events).
 
 ## Query
-(Will be added in `sumo/queries/sudo_failures.txt`)
+```sumo
+_sourceCategory=lab/auth
+"sudo"
+"authentication failure"
+```
 
 ## Alert logic
 (Will be added in `sumo/monitors/`)
